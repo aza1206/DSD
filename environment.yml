@@ -1,0 +1,21 @@
+name: dsd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.1.*
+  - torchvision=0.16.*
+  - pytorch-cuda=12.1
+  - numpy=1.26.*
+  - pandas=2.1.*
+  - pillow=10.*
+  - tqdm
+  - pip
+  - pip:
+      - timm==1.0.11
+      - scipy==1.11.*
+      - matplotlib==3.8.*
+      - opencv-python-headless==4.9.*

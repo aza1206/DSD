@@ -1,0 +1,35 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / IDE — strip before zipping for double-blind submission
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# Data & weights — never commit
+data/
+adv_data/
+vit_weight/
+*.bin
+*.pth
+*.pt
+*.tar
+*.tar.gz
+
+# Logs / scratch
+*.log
+*.csv.tmp
+.ipynb_checkpoints/
+
+# Git history (must be absent in anonymized archive)
+.git/
